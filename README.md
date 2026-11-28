@@ -1,3 +1,6 @@
+<img width="1102" height="414" alt="image" src="https://github.com/user-attachments/assets/909e8f33-4b65-4212-8315-baa896f75993" /> <img width="1200" height="517" alt="image" src="https://github.com/user-attachments/assets/36d9b982-487a-43e0-bc1d-44ff085fda58" />
+
+
 # Retrieval-Augmented Generation (RAG) Projects
 
 This repository contains implementations of different Retrieval-Augmented Generation (RAG) pipelines, exploring document processing, embedding generation, vector databases, semantic retrieval, and LLM-based response generation.
