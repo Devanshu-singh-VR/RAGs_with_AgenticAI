@@ -1,0 +1,17 @@
+
+
+A computer mouse is a hand-held hardware input device that detects two-dimensional motion relative to a flat surface to control an on-screen cursor.
+
+Key Parts
+
+• Left Button: Used for primary actions like selecting, clicking, and dragging items.
+• Right Button: Used to open context-sensitive menus and extra options.
+• Scroll Wheel / Middle Button: Used to scroll up and down through documents or web pages.
+• Motion Sensor: Optical or laser sensors underneath that track movement (older models used a rolling ball).
+
+Common Types
+
+• Wired vs. Wireless: Connects via a USB cable or cordless radio frequency / Bluetooth.
+• Optical and Laser: Uses light-emitting diodes (LEDs) or lasers to track surface movement with high precision.
+• Gaming and Ergonomic: Built with high-DPI sensors, programmable extra buttons, or specialized shapes for hand comfort.
+Would you like to learn about mouse troubleshooting tips, how to choose a gaming mouse, or animal mice instead?

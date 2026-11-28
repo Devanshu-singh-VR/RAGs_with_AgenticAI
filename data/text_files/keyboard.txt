@@ -1,0 +1,19 @@
+A computer keyboard is a primary hardware input device used to enter text, numbers, symbols, and system commands into a computer or electronic device.
+
+Key Layouts and Structure
+
+• QWERTY Layout: The most common standard arrangement, named after the first six letters in the top-left row of alphabet keys, derived from historical typewriters. Alternative layouts include DVORAK and language-specific variations.
+• Key Categories:
+	• Alphanumeric Keys: Letters (A–Z) and numbers (0–9).
+	• Function Keys: Top-row keys (F1–F12) used for software-specific commands.
+	• Modifier Keys: Shift, Ctrl, Alt, and OS-specific keys (Windows or Command) used in combination with other keys.
+	• Navigation & Editing Keys: Arrow keys, Enter, Backspace, Delete, Home, and End.
+	• Numeric Keypad: A dedicated grid of numbers on the right side of full-size keyboards for rapid data entry.
+
+Common Keyboard Types
+
+• Membrane Keyboards: Use a pressure-sensitive rubber dome and a flexible membrane sheet; they are quiet, affordable, and common in standard office setups.
+• Mechanical Keyboards: Feature individual physical switches under every key, offering high durability, customizability, and distinct typing feedback (linear/red, clicky/blue, or tactile/brown).
+• Ergonomic Keyboards: Designed with curved or split layouts to promote natural hand and wrist positioning to reduce strain.
+• Wireless & Bluetooth Keyboards: Connect via USB RF dongles or direct Bluetooth pairing for cable-free setups.
+Here is an overview explaining the different types of computer keyboards and their underlying mechanisms:
