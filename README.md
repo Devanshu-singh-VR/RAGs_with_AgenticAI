@@ -9,24 +9,24 @@ The projects explore different approaches to building RAG systems, from custom r
 
 ## Projects
 
-### 1. Agentic RAG with LangGraph
+### 1. [Agentic RAG with LangGraph](https://github.com/Devanshu-singh-VR/RAGs_with_AgenticAI/blob/main/notebook/agentic_rag.ipynb)
 - Implemented a state-based RAG workflow using LangGraph.
 - Added conditional routing to decide whether document retrieval is required before generating an answer.
 - Connected retrieval and generation nodes using a graph-based workflow.
 
-### 2. RAG with ChromaDB
+### 2. [RAG with ChromaDB](https://github.com/Devanshu-singh-VR/RAGs_with_AgenticAI/blob/main/notebook/pdf_loader.ipynb)
 - Developed a custom PDF ingestion and text-chunking pipeline.
 - Generated embeddings using Sentence Transformers.
 - Stored document embeddings in ChromaDB and implemented similarity-based retrieval.
 - Implemented retrieval filtering and context-based answer generation.
 
-### 3. RAG with MongoDB Atlas Vector Search
+### 3. [RAG with MongoDB Atlas Vector Search](https://github.com/Devanshu-singh-VR/RAGs_with_AgenticAI/blob/main/notebook/mongoRAG.ipynb)
 - Built a document processing pipeline using PyPDFLoader and text chunking.
 - Generated embeddings using OpenAI embedding models.
 - Stored embeddings and document chunks in MongoDB Atlas.
 - Implemented vector similarity search using MongoDB Atlas Vector Search.
 
-### 4. RAG with OpenAI File Search
+### 4. [RAG with OpenAI File Search](https://github.com/Devanshu-singh-VR/RAGs_with_AgenticAI/blob/main/notebook/openAIRAG.ipynb)
 - Implemented a managed RAG pipeline using OpenAI Vector Stores and File Search.
 - Uploaded and indexed PDF documents for semantic retrieval.
 - Integrated document retrieval with LLM-based answer generation using the OpenAI Responses API.
