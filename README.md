@@ -1,4 +1,4 @@
-<img width="1102" height="414" alt="image" src="https://github.com/user-attachments/assets/909e8f33-4b65-4212-8315-baa896f75993" /> <img width="1200" height="517" alt="image" src="https://github.com/user-attachments/assets/36d9b982-487a-43e0-bc1d-44ff085fda58" />
+<img width="777" height="166" alt="image" src="https://github.com/user-attachments/assets/4b5630b7-13ac-449e-8701-8e9fd24ced5e" />
 
 
 # Retrieval-Augmented Generation (RAG) Projects
